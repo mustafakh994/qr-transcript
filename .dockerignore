@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-server
+data
+.git
+.env
+.env.*
+*.md
+docker/nginx/conf.d/bootstrap
+.cursor
